@@ -1,0 +1,20 @@
+JavaScript Array Methods – Simple Guide
+
+If you’re working with JavaScript (especially in React), mastering array methods is a must. Here’s a quick breakdown
+
+✨ filter() – returns a new array with elements that match a condition
+✨ map() – transforms each element into something new
+✨ find() – gives the first matching element
+✨ findIndex() – returns index of the first match
+✨ fill() – replaces elements with a fixed value (modifies array)
+✨ every() – checks if all elements satisfy a condition
+✨ some() – checks if at least one element satisfies a condition
+✨ concat() – merges arrays into a new array
+✨ includes() – checks if a value exists in the array
+✨ push() – adds elements to the end (modifies array)
+✨ pop() – removes last element (modifies array)
+
+Tip:
+Use map & filter heavily in React for rendering and data transformation.
+
+Clean code + right method = better performance & readability 
